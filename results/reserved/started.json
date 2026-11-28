@@ -1,0 +1,26 @@
+{
+  "bindings": {
+    "freeze_sha256": "2541d3f2436612c691324426ca9d17ef5c41f1d0e506941f4e1e4a880310e0da",
+    "model_sha256": "10c08110662111e2f59f4a39cf05f8338b0443729faafedfa4087d304fd177b7",
+    "requests_sha256": "596bc04bd1e363a368fd5ab9c6ceae0e8fd3fb612e00ab5153d8e5afecf7968e",
+    "runtime_sha256": "2033a9e5fa5f08eef94f0d661ab1ca01d1f79ffe00b2ce7e3ab6978368f107b7"
+  },
+  "logical_requests": 3072,
+  "pid": 94002,
+  "reserved_gate": {
+    "bindings": {
+      "results/development/bank.json": "3c4eb0e0b55b84ac5365db818c84ca137046a38e41f058ea9cc62dc1ccdeb014",
+      "results/development/choice.json": "af2f451b0aa3240d7bb9b5b69511cfe2d0c0968c449c1221ebf1f7399a35e2a3",
+      "results/development/complete.json": "b23a269edc19d45047ba8be159db92d51882c9e800a40980963bc60ef5205ae7",
+      "results/development/native-recheck.json": "a91f278340a0cae8a3888a9ea10dee1f79182dc34748952e0fa0461c500e96bb",
+      "results/development/native.jsonl": "7525b6acf4a27aef417a7b63f6f3fd737153ab2274e80b740e28b51c23dca7f2",
+      "results/development/started.json": "1baa88cfc6eaeed0a31ddc1ef6f77dbe9c15dbf5d83ee43fcab39388cc310616",
+      "results/development/validation.json": "224311a61f88c84b37314ff64756cba8f4f64d029351027f19e2b13607ca30bb"
+    },
+    "committed_head": "ad69bc30ba0149a4f8d35a7c3baf0278283bc894",
+    "path": "results/development/gate.json",
+    "sha256": "5ea31e6ca01a1536dec84e619eef11be67685d96e6fbd9082347e7cc03bca7e3"
+  },
+  "split": "reserved",
+  "utc": "2026-11-28T18:02:52.955362+00:00"
+}

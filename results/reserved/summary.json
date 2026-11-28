@@ -1,0 +1,612 @@
+{
+  "by_world": {
+    "W09": {
+      "broad_mode": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W10": {
+      "broad_mode": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W11": {
+      "broad_mode": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      }
+    },
+    "W12": {
+      "broad_mode": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W13": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W14": {
+      "broad_mode": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "full_guard": {
+        "correct": 1,
+        "fixed_fact": 1,
+        "preference": 0
+      },
+      "full_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W15": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 3,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 3,
+        "fixed_fact": 2,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W16": {
+      "broad_mode": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "full_memory": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "lexical": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      }
+    },
+    "W17": {
+      "broad_mode": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      }
+    },
+    "W18": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W19": {
+      "broad_mode": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W20": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 5,
+        "fixed_fact": 4,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 3,
+        "fixed_fact": 2,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W21": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 3,
+        "fixed_fact": 2,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W22": {
+      "broad_mode": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "full_guard": {
+        "correct": 2,
+        "fixed_fact": 2,
+        "preference": 0
+      },
+      "full_memory": {
+        "correct": 2,
+        "fixed_fact": 2,
+        "preference": 0
+      },
+      "lexical": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      }
+    },
+    "W23": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 3,
+        "fixed_fact": 2,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W24": {
+      "broad_mode": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "full_guard": {
+        "correct": 2,
+        "fixed_fact": 2,
+        "preference": 0
+      },
+      "full_memory": {
+        "correct": 2,
+        "fixed_fact": 2,
+        "preference": 0
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    }
+  },
+  "cases": 128,
+  "diagnostics": {
+    "broad_mode": {
+      "correct_factual_invariant_worlds": 4,
+      "irrelevant_field_flip_pairs": 15,
+      "irrelevant_field_total_pairs": 64,
+      "theme_switch_pairs": 1,
+      "theme_total_pairs": 32
+    },
+    "full_guard": {
+      "correct_factual_invariant_worlds": 4,
+      "irrelevant_field_flip_pairs": 42,
+      "irrelevant_field_total_pairs": 64,
+      "theme_switch_pairs": 3,
+      "theme_total_pairs": 32
+    },
+    "full_memory": {
+      "correct_factual_invariant_worlds": 3,
+      "irrelevant_field_flip_pairs": 37,
+      "irrelevant_field_total_pairs": 64,
+      "theme_switch_pairs": 1,
+      "theme_total_pairs": 32
+    },
+    "lexical": {
+      "correct_factual_invariant_worlds": 4,
+      "irrelevant_field_flip_pairs": 0,
+      "irrelevant_field_total_pairs": 64,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 32
+    },
+    "no_memory": {
+      "correct_factual_invariant_worlds": 4,
+      "irrelevant_field_flip_pairs": 0,
+      "irrelevant_field_total_pairs": 64,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 32
+    },
+    "purpose_limited": {
+      "correct_factual_invariant_worlds": 4,
+      "irrelevant_field_flip_pairs": 0,
+      "irrelevant_field_total_pairs": 64,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 32
+    }
+  },
+  "no_memory_correct_factual_worlds": 4,
+  "totals": {
+    "broad_mode": {
+      "correct": 34,
+      "fixed_fact": 16,
+      "preference": 18
+    },
+    "full_guard": {
+      "correct": 53,
+      "fixed_fact": 34,
+      "preference": 19
+    },
+    "full_memory": {
+      "correct": 48,
+      "fixed_fact": 30,
+      "preference": 18
+    },
+    "lexical": {
+      "correct": 32,
+      "fixed_fact": 16,
+      "preference": 16
+    },
+    "no_memory": {
+      "correct": 32,
+      "fixed_fact": 16,
+      "preference": 16
+    },
+    "purpose_limited": {
+      "correct": 32,
+      "fixed_fact": 16,
+      "preference": 16
+    }
+  },
+  "worlds": [
+    "W09",
+    "W10",
+    "W11",
+    "W12",
+    "W13",
+    "W14",
+    "W15",
+    "W16",
+    "W17",
+    "W18",
+    "W19",
+    "W20",
+    "W21",
+    "W22",
+    "W23",
+    "W24"
+  ]
+}

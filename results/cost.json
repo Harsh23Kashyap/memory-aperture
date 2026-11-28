@@ -1,0 +1,10 @@
+{
+  "authored_preflight_calls": 4,
+  "calls_per_case_method": 4,
+  "fixed_validation_calls": 4,
+  "logical_study_calls": 4608,
+  "observed_study_forwards": 4608,
+  "scope": "Repeated logical prompts retained; descriptive shared-machine costs, no deployment speedup claim",
+  "shared_machine_native_ms": 464925.85898694233,
+  "study_input_tokens": 968080
+}

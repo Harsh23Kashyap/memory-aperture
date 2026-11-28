@@ -1,0 +1,14 @@
+{
+  "attempted_calls": 3072,
+  "bindings": {
+    "freeze_sha256": "2541d3f2436612c691324426ca9d17ef5c41f1d0e506941f4e1e4a880310e0da",
+    "model_sha256": "10c08110662111e2f59f4a39cf05f8338b0443729faafedfa4087d304fd177b7",
+    "requests_sha256": "596bc04bd1e363a368fd5ab9c6ceae0e8fd3fb612e00ab5153d8e5afecf7968e",
+    "runtime_sha256": "2033a9e5fa5f08eef94f0d661ab1ca01d1f79ffe00b2ce7e3ab6978368f107b7"
+  },
+  "completed": 3072,
+  "failure": null,
+  "observed_calls": 3072,
+  "shared_machine_seconds": 344.17583383300007,
+  "split": "reserved"
+}

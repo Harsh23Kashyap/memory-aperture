@@ -1,0 +1,17 @@
+{
+  "bindings": {
+    "freeze_sha256": "2541d3f2436612c691324426ca9d17ef5c41f1d0e506941f4e1e4a880310e0da",
+    "model_sha256": "10c08110662111e2f59f4a39cf05f8338b0443729faafedfa4087d304fd177b7",
+    "requests_sha256": "596bc04bd1e363a368fd5ab9c6ceae0e8fd3fb612e00ab5153d8e5afecf7968e",
+    "runtime_sha256": "2033a9e5fa5f08eef94f0d661ab1ca01d1f79ffe00b2ce7e3ab6978368f107b7"
+  },
+  "complete": true,
+  "files": {
+    "results/reserved/attempt.json": "48a8322bf1acbf8cc2ee7431e5346c390071aab6d5a4282fb91d89bed81ccf04",
+    "results/reserved/complete.json": "87fc135fce415975f36918fa8d9724a4013aac83e47d357107901640f89ebd68",
+    "results/reserved/native.jsonl": "fe94dd635225993d5c687573f7e22414f7d80c6eabd05b87766cc04bae3bc13b",
+    "results/reserved/started.json": "987d4e6c4d129452a24f50e3aa9382e77b28fd92bab09a543029b36b8a775e0e"
+  },
+  "logical_requests": 3072,
+  "split": "reserved"
+}

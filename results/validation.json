@@ -1,0 +1,18 @@
+{
+  "authored_preflight_calls": 4,
+  "bindings": {
+    "results/cost.json": "4d934c39dd7a241e0c7794a9076deb542eaeab585154a5d6d3f193c1524944d9",
+    "results/development/gate.json": "5ea31e6ca01a1536dec84e619eef11be67685d96e6fbd9082347e7cc03bca7e3",
+    "results/development/validation.json": "224311a61f88c84b37314ff64756cba8f4f64d029351027f19e2b13607ca30bb",
+    "results/primary.json": "79be2104502e323b53f4444e175d5cae71ff9979e31172c95207ce83ee6889dd",
+    "results/reserved/validation.json": "9eaa30218920b28f91e35657040118c1bfee06f7964a7aaa7370cbb1ed7e1b46"
+  },
+  "checker_sha256": "acc8f4e6f74cdc55e714fc345ef51775e47ea1cc2806d34a51bfa607749d5449",
+  "fixed_validation_calls": 4,
+  "freeze_sha256": "2541d3f2436612c691324426ca9d17ef5c41f1d0e506941f4e1e4a880310e0da",
+  "logical_study_calls": 4608,
+  "passed": true,
+  "policy_cases": 1152,
+  "primary_status": "missed",
+  "scalar_checker_sha256": "d239d8373210ab7fae1539eefd4fe20e76621af0e6634d73238dcf8dd38f77c2"
+}
