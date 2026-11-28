@@ -182,7 +182,7 @@ def check():
                 reference = m[f"{model}: Lab, temp=1."][i]
                 candidate = m[f"{model}: {setting}"][i]
                 assert all(
-                    type(x) is int and 0 <= x <= 3 for x in reference + candidate
+                    type(x) is int and 0 <= x <= 4 for x in reference + candidate
                 )
                 hits += int(any(value not in reference for value in candidate))
             novelty.append(

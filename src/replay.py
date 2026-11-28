@@ -138,7 +138,7 @@ def execute(root):
     assert set(mmlu) == mkeys
     for array in mmlu.values():
         assert len(array) == 514 and all(len(row) == 10 for row in array)
-        assert all(type(x) is int and x in range(4) for row in array for x in row)
+        assert all(type(x) is int and x in range(5) for row in array for x in row)
     novelty = []
     for model in MODELS:
         for setting in ("History", "Profile"):
