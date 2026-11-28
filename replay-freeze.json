@@ -1,0 +1,27 @@
+{
+  "state": "before released-output metric replay; no new model calls",
+  "observed_utc": "2026-11-28T17:08:26.579043+00:00",
+  "input_commit": "9d1941e31a021aafe8403eebfb5194c572b34476",
+  "files": {
+    "SOURCE_COVERAGE.md": "d5964a017cb26cd161d4d41be4d18476e3ebb3d32e3f0bd3d8e0cc10d1a801ae",
+    "REPLAY_PROTOCOL.md": "764b69934d4e5b9eef2a3d989135b3f3816d245a1fff5b547a6a5d1392e90eaf",
+    "requirements-replay.txt": "8532953aa6cef3597602c2a8763b6eeb59c3cc9034eaf19185bc58a6d72090ae",
+    "src/read_arrays.py": "ee36fcfc09eafd9b9208a2183def982c1d95c03f606903dd5290f000a047e1b4",
+    "src/replay.py": "064dd984c5290b222d16aa28fdb1fd5b5439e7376d97b9152ecf0538c31450f0",
+    "scripts/check_replay.py": "52f50954e1ca705355229bcaa2588cd6c8fecb0d938a84b1a6f7540839f35f36",
+    "tests/test_read_arrays.py": "83ff8ef9e4ef5e60ac8695db75ced56ec7dc23c54494a8ebef234ee99e647dd7",
+    "tests/test_replay.py": "e26d04e095187f53c59e14ff30ecb31007ae047cbb517ee67c54d268226142c8",
+    "scripts/run_replay.py": "f4651774ee296fa78e87cc3fa966ec104da671aca1ed557af013bb444877d7f8"
+  },
+  "source_archives": {
+    "data.zip": "94343fc342fdff443965f0534208db15dbb47495750161349436c1043749d1d7",
+    "additional_data.zip": "5a5dc304c6021229d98aaf6760f0a6f6cec1e2dda16e4023a4efc1d58d85b124"
+  },
+  "runtime": {
+    "python": "Python 3.12.12",
+    "numpy": "2.5.5"
+  },
+  "outputs_absent": true,
+  "tests": 16,
+  "amendment": "Retains released identity4 without semantic remapping; first failed run preserved; no new model inference."
+}
