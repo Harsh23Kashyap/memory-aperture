@@ -1,5 +1,7 @@
 # Memory Aperture
 
+Live application: https://harsh23kashyap.github.io/memory-aperture/
+
 A small experiment on which memory fields a client should supply, plus an interactive replay of recorded decisions. It follows Angelina Wang and collaborators' work on offline evaluation and personalization.
 
 The proposed permission filter missed the target: 32/128 correct reserved cases versus FullGuard's 53/128. The factual model-signal floors also failed. The application keeps that limitation visible rather than presenting answer stability as an improvement.
@@ -15,6 +17,6 @@ python -m website.build
 python -m http.server 8830
 ```
 
-Open website/dist/ on the local server. Reproducing native inference separately requires the recorded model files, runtime and compatible MPS machine; building the page does not reproduce those measurements. Website QUALITY.md will identify the actual dated browser/accessibility/performance checks before delivery.
+Open website/dist/ on the local server. Reproducing native inference separately requires the recorded model files, runtime and compatible MPS machine; building the page does not reproduce those measurements. QUALITY.md records the actual native checks and first official performance report: mobile 98, desktop 100; other automated categories 100. Spoken screen-reader and device checks remain separate.
 
 Owned code is MIT. Fonts retain their SIL OFL1.1 notices; see website/ASSETS.md. Codex assisted with the implementation and interface. No university endorsement or research appointment is implied.

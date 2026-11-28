@@ -20,4 +20,10 @@ Spoken screen-reader output, physical devices, OS-level motion changes, print an
 
 ## Delivery
 
-Public GitHub, remote CI, hosted-byte verification and official mobile/desktop PageSpeed measurements are pending. Local build and browser checks are separate from public delivery. Later dated entries will identify the measured commit and retain superseded failures.
+Published at https://harsh23kashyap.github.io/memory-aperture/ with source at https://github.com/Harsh23Kashyap/memory-aperture. Runtime commit 7860fee387c6e5da5c55319383cd200cca44a057 passed CI and Pages run 46176027729. All seven live runtime files returned HTTP 200 and match the actual CI Pages artifact byte for byte. The hosted catalog search, W24 selection, preference task, FullGuard result and theme switch passed a native smoke check.
+
+The first official PageSpeed report is https://pagespeed.web.dev/analysis/https-harsh23kashyap-github-io-memory-aperture/f58cmby23xisey8m8adlej, reported 29 November 2026 at 00:00:40 Asia/Kolkata, Lighthouse 13.6.0. Mobile performance 98; desktop 100. Accessibility, best practices and SEO 100 on both. Mobile FCP/LCP 1,136 ms, Speed Index 4,079 ms; desktop FCP/LCP 355 ms, Speed Index 539 ms. Total blocking time 0 ms and displayed CLS 0 on both. There is no CrUX field data. These are one dated synthetic report's measurements, not a real-user guarantee. The 76 KiB cache-lifetime advisory concerns provider-hosted static assets; no repeated unchanged analysis was used to improve the score.
+
+A later documentation-only commit records these observations. It does not change the measured page or sealed scientific evidence. Final document-head CI and runtime byte equality are checked separately.
+
+The npx UI Skills routing and selected ibelick/fixing-accessibility guidance were read for this audit. Targeted fixes preserve native buttons, labelled fields, visible focus and reduced-motion behavior; no UI library migration was needed.
