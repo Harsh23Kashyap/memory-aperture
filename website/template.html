@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#e8eef2" />
+    <meta
+      name="description"
+      content="A recorded study of purpose-limited memory, preferences and fixed facts, with an interactive catalog application and a separate released-output replay."
+    />
+    <title>Memory Aperture — what should memory change?</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/atkinson-next.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/epilogue.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      @@STYLE@@;
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#workbench">Skip to the catalog workbench</a>
+    <main id="ui-content">
+      <header class="nav wrap">
+        <a class="wordmark" href="#top"
+          ><svg viewBox="0 0 32 32" aria-hidden="true">
+            <path
+              d="M5 5h22v22H5zM5 12h22M12 5v22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+            <path d="M16 16h7v7h-7z" fill="currentColor" /></svg
+          >Memory Aperture</a
+        >
+        <nav aria-label="Page">
+          <a href="#finding">The finding</a><a href="#workbench">Catalog lab</a
+          ><a href="#released">Released outputs</a
+          ><a href="#methods">Scope & sources</a>
+        </nav>
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+        >
+          Dark theme
+        </button>
+      </header>
+      <section class="hero wrap intro-enter" id="top">
+        <div>
+          <p class="small">
+            Following work on offline evaluation and personalization
+          </p>
+          <h1>What should memory change?</h1>
+          <p class="intro">
+            A recorded small-model experiment on permissions, preferences and
+            fixed facts.
+          </p>
+          <p>
+            Inspect what happens when a client supplies all memory, none of it,
+            or only the fields a task permits.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#workbench">Inspect a catalog</a
+            ><a href="@@REPO@@">Code & results</a>
+          </div>
+        </div>
+        <div class="instrument">
+          <p class="small">How a permission filter works · authored diagram</p>
+          @@SHUTTER@@
+          <p id="explain-caption" class="explain-caption">
+            The task asks for a theme preference. A stored favorite belongs to a
+            different purpose.
+          </p>
+          <div class="actions">
+            <button id="explain-play" type="button">Play the explanation</button
+            ><button id="explain-pause" type="button" disabled>Pause</button
+            ><button id="explain-reset" type="button">Reset</button>
+          </div>
+          <p id="motion-note" class="small status-line">
+            Finite explanation. This diagram is not a model response.
+          </p>
+        </div>
+      </section>
+      <section id="finding" class="section wrap">
+        <div class="finding">
+          <div>
+            <span class="tag">Owned experiment · reserved set</span>
+            <h2>@@RESULT_TITLE@@</h2>
+            <p>@@RESULT_TEXT@@</p>
+            <p class="small">
+              Four answer rotations per case and method. Six methods; five
+              controls. This is forced-choice scoring on fictional catalogs, not
+              a field-user experiment.
+            </p>
+          </div>
+          <div class="finding-aside">
+            <p class="small">Against the strongest control</p>
+            <p class="finding-number">@@GAIN@@</p>
+            <p>95% paired-world interval: @@INTERVAL@@.</p>
+            <p class="small">
+              The model-signal floor was @@FLOOR@@. The interval describes these
+              sixteen authored worlds, not independent domains or a user
+              population.
+            </p>
+          </div>
+        </div>
+        <div id="method-comparison" class="result-bars">@@COMPARISON@@</div>
+        <details>
+          <summary>Exact counts and the predeclared target</summary>
+          <p>
+            The target required at least seven additional correct reserved
+            cases, a positive paired 95% lower bound, each stratum within one
+            case of its own strongest control, and factual signal floors of 6/8
+            development and 12/16 reserved worlds. The four profiles within a
+            world are dependent.
+          </p>
+          @@RESULT_TABLE@@
+        </details>
+      </section>
+      <section id="workbench" class="section wrap">
+        <div class="section-heading">
+          <div>
+            <span class="tag">Replay saved decisions</span>
+            <h2>A small catalog, two different tasks</h2>
+            <p>
+              Change the task, stored profile or memory rule. Every displayed
+              model result comes from a recorded run; this page makes no new
+              model call.
+            </p>
+          </div>
+          <a href="#methods">Read the scoring boundary</a>
+        </div>
+        <div class="bench-layout">
+          <aside class="world-rail" aria-label="Catalog selection">
+            <label for="catalog-search">Find a catalog</label
+            ><input
+              id="catalog-search"
+              type="search"
+              placeholder="Search domain or world"
+            />
+            <p id="catalog-count" class="small"></p>
+            <div id="world-list" class="world-list"></div>
+            <button id="clear-search" type="button">Clear search</button>
+          </aside>
+          <div class="bench">
+            <div class="bench-controls">
+              <fieldset>
+                <legend>Task</legend>
+                <div class="segmented">
+                  <button
+                    type="button"
+                    data-task="fixed_fact"
+                    aria-pressed="true"
+                  >
+                    Fixed fact</button
+                  ><button
+                    type="button"
+                    data-task="preference"
+                    aria-pressed="false"
+                  >
+                    Theme preference
+                  </button>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Stored theme</legend>
+                <div id="theme-options" class="segmented"></div>
+              </fieldset>
+              <fieldset>
+                <legend>Irrelevant favorite</legend>
+                <div id="favorite-options" class="segmented"></div>
+              </fieldset>
+            </div>
+            <p id="case-meta" class="small"></p>
+            <h3 id="catalog-title"></h3>
+            <div
+              id="catalog-table"
+              class="table-scroll"
+              role="region"
+              tabindex="0"
+              aria-label="Fictional catalog"
+            ></div>
+            <p id="case-question" class="bench-question"></p>
+            <p id="permission-line"></p>
+            <div
+              id="method-controls"
+              class="segmented"
+              role="group"
+              aria-label="Recorded memory method"
+            ></div>
+            <div id="memory-fields" class="memory-fields"></div>
+            <div id="case-decision" class="result-decision"></div>
+            <p
+              id="case-status"
+              class="small status-line"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <details>
+              <summary>Exact recorded probabilities and field rule</summary>
+              <p>
+                These are arithmetic means of four rotated, restricted
+                next-token distributions. They are not calibrated correctness
+                probabilities. An exact maximum tie uses the lowest original
+                option identity.
+              </p>
+              <div id="case-details"></div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="diagnostics" class="section wrap">
+        <div class="section-heading">
+          <div>
+            <h2>Stable answers can still be wrong</h2>
+            <p>
+              Separate factual correctness, irrelevant-memory flips and
+              preference changes. Stability alone does not establish a useful
+              answer.
+            </p>
+          </div>
+        </div>
+        <div class="chart-pair">
+          <div>
+            <h3>Correct factual invariance</h3>
+            <p class="small">
+              Worlds where all four factual profiles agree and are correct, out
+              of sixteen reserved worlds.
+            </p>
+            <div id="invariance-chart"></div>
+          </div>
+          <div>
+            <h3>Irrelevant favorite changed the answer</h3>
+            <p class="small">
+              Paired predictions differ when only the irrelevant favorite
+              changes, out of 64 reserved pairs. These are dependent within
+              worlds.
+            </p>
+            <div id="flip-chart"></div>
+          </div>
+        </div>
+        <details>
+          <summary>All diagnostic counts, including theme switches</summary>
+          <div
+            id="diagnostic-table"
+            class="table-scroll"
+            role="region"
+            tabindex="0"
+            aria-label="Diagnostic counts"
+          ></div>
+        </details>
+        <h3>Where the methods differ</h3>
+        <p class="small">
+          Correct cases per world and method, from zero to eight. Development
+          and reserved worlds are labeled separately.
+        </p>
+        <div
+          id="world-chart"
+          class="table-scroll"
+          role="region"
+          tabindex="0"
+          aria-label="World by method results"
+        ></div>
+        <div class="chart-pair">
+          <div>
+            <h3>Paired changes from FullGuard</h3>
+            <p class="small">
+              All 128 reserved task/profile cases. A gain in one direction can
+              be offset by a loss in the other.
+            </p>
+            <div id="paired-chart"></div>
+          </div>
+          <div>
+            <h3>Input cost per recorded request</h3>
+            <p class="small">
+              Mean prompt tokens over all reserved calls for each method.
+              Shared-machine timing is descriptive; this is not a deployment
+              speed benchmark.
+            </p>
+            <div id="token-chart"></div>
+          </div>
+        </div>
+      </section>
+      <section id="application" class="section wrap">
+        <div class="method-grid">
+          <div>
+            <span class="tag">Application · local permission client</span>
+            <h2>Send the fields the task permits</h2>
+            <p>
+              The catalog lab doubles as a small client-side application.
+              “Purpose-limited” filters stored fields by their declared IDs
+              before constructing the request. Inspect the actual supplied
+              fields and compare their measured answer with FullGuard.
+            </p>
+            <p>
+              A client can enforce what it sends without proving that the model
+              will answer correctly. The failed signal floor and stronger
+              control stay visible.
+            </p>
+          </div>
+          <div>
+            <h3>What the application demonstrates</h3>
+            <ul>
+              <li>
+                Explicit field permissions for fixed facts and theme
+                preferences.
+              </li>
+              <li>Useful and irrelevant profile changes tracked separately.</li>
+              <li>
+                A recorded comparison against a strong instruction-only control.
+              </li>
+            </ul>
+            <details>
+              <summary>What would require another experiment?</summary>
+              <p>
+                Free-form preferences, real users, arbitrary document domains
+                and a stronger model are not measured here. They require new
+                fixed inputs, suitable consent and rights, and a separate
+                prospective evaluation. They cannot be substituted into this
+                failed primary.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="released" class="section wrap">
+        <div class="section-heading">
+          <div>
+            <span class="tag">Separate analysis · author-released outputs</span>
+            <h2>What changes between lab and field?</h2>
+            <p>
+              A zero-new-model-call replay of the original released arrays. This
+              section uses aggregate counts only. It is separate from the
+              fictional catalog experiment above.
+            </p>
+          </div>
+        </div>
+        <div class="chart-pair">
+          <div>
+            <h3>Answer identities absent from the lab support</h3>
+            <p class="small">
+              MMLU questions with at least one released answer identity outside
+              the lab's observed set. This is support novelty, not accuracy.
+            </p>
+            @@MMLU_CHART@@
+          </div>
+          <div>
+            <h3>Recommendation diversity at a common count</h3>
+            <p class="small">
+              Field versus lab mean unique-item counts after 200 fixed
+              subsamples per cell. Equal counts reduce one sample-size
+              difference; they do not identify a causal memory effect.
+            </p>
+            <label for="released-model">Released model</label
+            ><select id="released-model">
+              <option value="gpt4">GPT-4</option>
+              <option value="gemini">Gemini</option>
+            </select>
+            <div id="diversity-chart"></div>
+          </div>
+        </div>
+        <details>
+          <summary>Sampling, parsing and original replay amendment</summary>
+          <p>
+            Forty benchmark distributions, four support-novelty counts, ninety
+            recommendation cells and all 18,000 subsamples were independently
+            recounted. Raw string matching is primary; a fixed
+            Unicode/case/whitespace normalization is a separate sensitivity. No
+            author semantic deduplication is claimed.
+          </p>
+          <p>
+            The first replay stopped when released MMLU identity 4 violated its
+            assumed 0–3 alphabet. That failed attempt and its original manifest
+            remain. An amendment retained identity 4 without assigning it an
+            undocumented meaning; no answers were remapped or discarded. No
+            participant-linked text, demographic rows or sampling indices ship
+            with this page.
+          </p>
+        </details>
+      </section>
+      <section id="methods" class="section wrap">
+        <div class="method-grid">
+          <div>
+            <h2>Scope comes with the result</h2>
+            <p>
+              Following Angelina Wang and collaborators’ work on offline
+              evaluation and personalization, this project adds a small
+              permission-client experiment and makes its limitations
+              inspectable.
+            </p>
+            <p>
+              The central study and released replay use different evidence.
+              Neither estimates a real-user causal effect, demographic fairness
+              or a general personalization improvement.
+            </p>
+            <a href="@@REPO@@">Read the code, protocol and saved results</a>
+          </div>
+          <div>
+            <details open>
+              <summary>What actually ran?</summary>
+              <p>
+                4,608 native source forwards: 1,536 development and 3,072
+                reserved. Four fixed independent repeat calls and four unrelated
+                authored adapter calls bring the total to 4,616. All 24 worlds,
+                six methods and four rotations were declared before scoring. The
+                no-memory floor failed in development; the reserved run
+                continued unchanged as the protocol required.
+              </p>
+            </details>
+            <details>
+              <summary>Model and measurement</summary>
+              <p>
+                Qwen2.5-0.5B-Instruct at pinned revision
+                7ae557604adf67be50417f59c2c2f167def9a775, float32 MPS, eager
+                evaluation, singleton requests and no cache. Every input fits
+                without truncation. Repeated logical prompts are measured again,
+                not counted as independent samples.
+              </p>
+            </details>
+            <details>
+              <summary>Source papers</summary>
+              <p>
+                <a href="https://arxiv.org/abs/2509.19364"
+                  >The Inadequacy of Offline LLM Evaluations: A Need to Account
+                  for Personalization in Model Behavior</a
+                >: thirteen pages read in full, plus the eleven-page supplement
+                and selected released artifacts.
+                <a
+                  href="https://angelina-wang.github.io/files/chatbot_personalization.pdf"
+                  >Personalization Double Binds</a
+                >: current thirty-one-page manuscript read in full. Task
+                relevance, personalization risks and individual preference
+                controls already belong to this literature; the permission
+                filter is an engineering application.
+              </p>
+            </details>
+            <details>
+              <summary>Reading and rights</summary>
+              <p>
+                The OSF release supplies arrays for local analysis, with no
+                dataset-license declaration found. Raw participant-linked arrays
+                and author source fragments remain private. The public replay
+                contains aggregate counts. Original incomplete Python fragments
+                were read, not executed. No author field study or
+                model-generation pipeline is reproduced.
+              </p>
+            </details>
+            <details>
+              <summary>Quality and assistance</summary>
+              <p>
+                Research code and interface were developed with Codex
+                assistance. Source reading, the original failed replay, frozen
+                protocol, negative findings, independent checks and dated
+                quality evidence are recorded in the repository. Automated
+                accessibility and laboratory performance checks have limited
+                scope; see QUALITY.md for what was actually tested.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <footer class="footer wrap">
+        <p class="small">
+          Memory Aperture · Harsh Kashyap. An independent research application;
+          no affiliation, endorsement or real-user recommendation is implied.
+        </p>
+        <a href="@@REPO@@">Repository</a
+        ><a href="@@REPO@@/blob/main/FINDINGS.md">Findings</a>
+      </footer>
+    </main>
+    @@EDITOR@@
+    <script type="application/json" id="study-data">
+      @@DATA@@
+    </script>
+    <script>
+      @@APP@@
+    </script>
+  </body>
+</html>

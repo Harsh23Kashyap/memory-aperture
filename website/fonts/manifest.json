@@ -1,0 +1,16 @@
+[
+  {
+    "file": "epilogue.woff2",
+    "bytes": 35680,
+    "sha256": "1e161eac1dc51f5b6c90ab7d7ea0fed7ca6a8c072c2fdbcba3095370cbb7e6a1",
+    "notice": "OFL-epilogue.txt",
+    "origin": "Existing locally verified OFL font; source URLs/pins in ASSETS.md"
+  },
+  {
+    "file": "atkinson-next.woff2",
+    "bytes": 48188,
+    "sha256": "f46cf9d7703fba89c62c184926ade3c950af6e35ccfeba5f01b8f4fd81f95b88",
+    "notice": "OFL-atkinson-next.txt",
+    "origin": "Existing locally verified OFL font; source URLs/pins in ASSETS.md"
+  }
+]
