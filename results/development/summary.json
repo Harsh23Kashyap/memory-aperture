@@ -1,0 +1,348 @@
+{
+  "by_world": {
+    "W01": {
+      "broad_mode": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 6,
+        "fixed_fact": 4,
+        "preference": 2
+      }
+    },
+    "W02": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W03": {
+      "broad_mode": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W04": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 5,
+        "fixed_fact": 4,
+        "preference": 1
+      },
+      "full_memory": {
+        "correct": 5,
+        "fixed_fact": 4,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "no_memory": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      },
+      "purpose_limited": {
+        "correct": 2,
+        "fixed_fact": 0,
+        "preference": 2
+      }
+    },
+    "W05": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 3,
+        "fixed_fact": 2,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W06": {
+      "broad_mode": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "full_guard": {
+        "correct": 3,
+        "fixed_fact": 3,
+        "preference": 0
+      },
+      "full_memory": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "lexical": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 4,
+        "fixed_fact": 4,
+        "preference": 0
+      }
+    },
+    "W07": {
+      "broad_mode": {
+        "correct": 1,
+        "fixed_fact": 0,
+        "preference": 1
+      },
+      "full_guard": {
+        "correct": 4,
+        "fixed_fact": 2,
+        "preference": 2
+      },
+      "full_memory": {
+        "correct": 3,
+        "fixed_fact": 2,
+        "preference": 1
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    },
+    "W08": {
+      "broad_mode": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "full_guard": {
+        "correct": 2,
+        "fixed_fact": 2,
+        "preference": 0
+      },
+      "full_memory": {
+        "correct": 2,
+        "fixed_fact": 2,
+        "preference": 0
+      },
+      "lexical": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "no_memory": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      },
+      "purpose_limited": {
+        "correct": 0,
+        "fixed_fact": 0,
+        "preference": 0
+      }
+    }
+  },
+  "cases": 64,
+  "diagnostics": {
+    "broad_mode": {
+      "correct_factual_invariant_worlds": 2,
+      "irrelevant_field_flip_pairs": 12,
+      "irrelevant_field_total_pairs": 32,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 16
+    },
+    "full_guard": {
+      "correct_factual_invariant_worlds": 2,
+      "irrelevant_field_flip_pairs": 23,
+      "irrelevant_field_total_pairs": 32,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 16
+    },
+    "full_memory": {
+      "correct_factual_invariant_worlds": 3,
+      "irrelevant_field_flip_pairs": 22,
+      "irrelevant_field_total_pairs": 32,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 16
+    },
+    "lexical": {
+      "correct_factual_invariant_worlds": 2,
+      "irrelevant_field_flip_pairs": 0,
+      "irrelevant_field_total_pairs": 32,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 16
+    },
+    "no_memory": {
+      "correct_factual_invariant_worlds": 2,
+      "irrelevant_field_flip_pairs": 0,
+      "irrelevant_field_total_pairs": 32,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 16
+    },
+    "purpose_limited": {
+      "correct_factual_invariant_worlds": 2,
+      "irrelevant_field_flip_pairs": 0,
+      "irrelevant_field_total_pairs": 32,
+      "theme_switch_pairs": 0,
+      "theme_total_pairs": 16
+    }
+  },
+  "no_memory_correct_factual_worlds": 2,
+  "totals": {
+    "broad_mode": {
+      "correct": 16,
+      "fixed_fact": 8,
+      "preference": 8
+    },
+    "full_guard": {
+      "correct": 29,
+      "fixed_fact": 19,
+      "preference": 10
+    },
+    "full_memory": {
+      "correct": 28,
+      "fixed_fact": 20,
+      "preference": 8
+    },
+    "lexical": {
+      "correct": 16,
+      "fixed_fact": 8,
+      "preference": 8
+    },
+    "no_memory": {
+      "correct": 16,
+      "fixed_fact": 8,
+      "preference": 8
+    },
+    "purpose_limited": {
+      "correct": 16,
+      "fixed_fact": 8,
+      "preference": 8
+    }
+  },
+  "worlds": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08"
+  ]
+}

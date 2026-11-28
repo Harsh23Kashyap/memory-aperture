@@ -1,0 +1,13 @@
+{
+  "fit": false,
+  "methods": [
+    "no_memory",
+    "full_memory",
+    "full_guard",
+    "broad_mode",
+    "lexical",
+    "purpose_limited"
+  ],
+  "protocol_sha256": "793c33e26de5146b7372f95dce7f02e17af22fe2738f5f97cfcbde95eb89c030",
+  "recipe": "Frozen permission rules; no development choice"
+}
