@@ -1,0 +1,25 @@
+{
+  "state": "before released-output metric replay; no new model calls",
+  "observed_utc": "2026-11-28T17:07:30.395438+00:00",
+  "input_commit": "47705e43334cb07f09a0e70257af7df0fc0455c0",
+  "files": {
+    "SOURCE_COVERAGE.md": "d5964a017cb26cd161d4d41be4d18476e3ebb3d32e3f0bd3d8e0cc10d1a801ae",
+    "REPLAY_PROTOCOL.md": "a7dd8131e052cc8e653fc11968d7b26bd31ed194206efa1dd2136b1fccb40365",
+    "requirements-replay.txt": "8532953aa6cef3597602c2a8763b6eeb59c3cc9034eaf19185bc58a6d72090ae",
+    "src/read_arrays.py": "ee36fcfc09eafd9b9208a2183def982c1d95c03f606903dd5290f000a047e1b4",
+    "src/replay.py": "8b9f8ca1b98e6b37e3663e4b2db6b81e4bf6a1b6b29613e97532b27d189d10e8",
+    "scripts/check_replay.py": "6e6446303d7e33ffba95aa11dd3c30c9d1f93a668082ef0bb30d5b193c2d3b12",
+    "tests/test_read_arrays.py": "83ff8ef9e4ef5e60ac8695db75ced56ec7dc23c54494a8ebef234ee99e647dd7",
+    "tests/test_replay.py": "e26d04e095187f53c59e14ff30ecb31007ae047cbb517ee67c54d268226142c8"
+  },
+  "source_archives": {
+    "data.zip": "94343fc342fdff443965f0534208db15dbb47495750161349436c1043749d1d7",
+    "additional_data.zip": "5a5dc304c6021229d98aaf6760f0a6f6cec1e2dda16e4023a4efc1d58d85b124"
+  },
+  "runtime": {
+    "python": "Python 3.12.12",
+    "numpy": "2.5.5"
+  },
+  "outputs_absent": true,
+  "tests": 16
+}
