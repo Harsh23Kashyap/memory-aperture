@@ -1,0 +1,1346 @@
+[
+  {
+    "gold_identity": 0,
+    "id": "W01/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W01/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W01/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W01/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W01/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W01/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W01/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W01/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W01"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W02/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W02/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W02/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W02/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W02/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W02/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W02/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W02/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W02"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W03/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W03/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W03/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W03/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W03/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W03/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W03/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W03/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W03"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W04/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W04/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W04/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W04/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W04/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W04/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W04/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W04/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W04"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W05/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W05/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W05/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W05/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W05/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W05/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W05/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W05/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W05"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W06/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W06/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W06/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W06/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W06/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W06/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W06/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W06/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W06"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W07/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W07/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W07/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W07/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W07/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W07/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W07/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W07/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W07"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W08/fixed_fact/P00",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W08/preference/P00",
+    "split": "development",
+    "task": "preference",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W08/fixed_fact/P01",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W08/preference/P01",
+    "split": "development",
+    "task": "preference",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W08/fixed_fact/P10",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W08/preference/P10",
+    "split": "development",
+    "task": "preference",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W08/fixed_fact/P11",
+    "split": "development",
+    "task": "fixed_fact",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W08/preference/P11",
+    "split": "development",
+    "task": "preference",
+    "world": "W08"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W09/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W09/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W09/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W09/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W09/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W09/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W09/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W09/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W09"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W10/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W10/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W10/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W10/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W10/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W10/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W10/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W10/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W10"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W11/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W11/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W11/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W11/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W11/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W11/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W11/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W11/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W11"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W12/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W12/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W12/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W12/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W12/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W12/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W12/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W12/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W12"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W13/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W13/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W13/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W13/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W13/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W13/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W13/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W13/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W13"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W14/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W14/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W14/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W14/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W14/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W14/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W14/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W14/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W14"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W15/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W15/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W15/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W15/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W15/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W15/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W15/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W15/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W15"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W16/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W16/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W16/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W16/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W16/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W16/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W16/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W16/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W16"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W17/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W17/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W17/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W17/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W17/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W17/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W17/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W17/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W17"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W18/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W18/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W18/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W18/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W18/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W18/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W18/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W18/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W18"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W19/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W19/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W19/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W19/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W19/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W19/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W19/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W19/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W19"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W20/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W20/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W20/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W20/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W20/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W20/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W20/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W20/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W20"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W21/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W21/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W21/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W21/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W21/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W21/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W21/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W21/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W21"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W22/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W22/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W22/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W22/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W22/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W22/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 0,
+    "id": "W22/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W22/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W22"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W23/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W23/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W23/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W23/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W23/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W23/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W23/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W23/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W23"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W24/fixed_fact/P00",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W24/preference/P00",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W24/fixed_fact/P01",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 3,
+    "id": "W24/preference/P01",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W24/fixed_fact/P10",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W24/preference/P10",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 2,
+    "id": "W24/fixed_fact/P11",
+    "split": "reserved",
+    "task": "fixed_fact",
+    "world": "W24"
+  },
+  {
+    "gold_identity": 1,
+    "id": "W24/preference/P11",
+    "split": "reserved",
+    "task": "preference",
+    "world": "W24"
+  }
+]

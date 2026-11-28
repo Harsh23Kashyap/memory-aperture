@@ -1,0 +1,22 @@
+[
+  {
+    "input_sha256": "0017750a88ffd346b638b826d4e37e77b44ffe12da670b71a910cb5230d048bc",
+    "key": "W07/preference/P00/broad_mode/1",
+    "split": "development"
+  },
+  {
+    "input_sha256": "009b3593d3d635702b2677e71e924daa3e2603ca4fe0a91a709edf3b9c35ff72",
+    "key": "W02/preference/P00/lexical/2",
+    "split": "development"
+  },
+  {
+    "input_sha256": "000be61e714e80effc62efa69f66b5a17246f6216f87c9e09c19476444b4e939",
+    "key": "W21/preference/P00/broad_mode/1",
+    "split": "reserved"
+  },
+  {
+    "input_sha256": "0046f1e4ce20cb06a11e0e629b7ee9bb19eeb028785d3ed1a11cf03ab73d686b",
+    "key": "W19/fixed_fact/P00/full_memory/1",
+    "split": "reserved"
+  }
+]

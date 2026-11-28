@@ -1,0 +1,17 @@
+{
+  "cases": 192,
+  "development_calls": 1536,
+  "distinct_prefixes": 1920,
+  "inputs": {
+    "bootstrap.json": "5ac4e49bd3e6533cebae8ccc79be5844e370e60e49a2c4662a9574fc045222d2",
+    "evaluator.json": "4dbfb72f9d1df2349bf533be57f4bf351c20057663d5120d2d983777ce1a953b",
+    "native-plan.json": "b59110c6bb8ee3b9ac0966cc3f4db1002f1c047e9f8264b4989faaecade6d4ac",
+    "requests.json": "e4c15ded4ae52a4218845547d55fa97b57610115c4b28f165bc1232954a35333",
+    "service.json": "4718e53e111d0d587ea5f406c4f4a1f3fc6f6603c07fec1a92d5b03f94ed862f"
+  },
+  "logical_calls": 4608,
+  "maximum_tokens": 248,
+  "model_calls": 0,
+  "reserved_calls": 3072,
+  "worlds": 24
+}
