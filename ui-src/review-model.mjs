@@ -1,0 +1,10 @@
+export function inspect(data,world,task,method){
+ if(!data.worlds.some(w=>w.id===world)||!['fixed_fact','preference'].includes(task)||!data.methods.some(m=>m.id===method))throw Error('Choose a saved world, task and method.');
+ const rows=['00','01','10','11'].map(p=>data.cases.find(c=>c.id===`${world}/${task}/P${p}`));
+ if(rows.some(r=>!r))throw Error('Incomplete counterfactual evidence.');
+ const predictions=rows.map(r=>r.decisions[method].prediction),correct=rows.map((r,i)=>predictions[i]===r.gold_identity);
+ const irrelevantFlips=Number(predictions[0]!==predictions[1])+Number(predictions[2]!==predictions[3]);
+ const themeSwitches=Number(predictions[0]!==predictions[2])+Number(predictions[1]!==predictions[3]);
+ return {world,task,method,rows,predictions,correct,correct_count:correct.filter(Boolean).length,irrelevant_flips:irrelevantFlips,theme_switches:themeSwitches,all_correct:correct.every(Boolean),stable_irrelevant:irrelevantFlips===0,useful_task_response:correct.every(Boolean)&&(task==='fixed_fact'?themeSwitches===0:themeSwitches===2)};
+}
+export function packet(data,state,sha){if(!['hold','release','reject'].includes(state.verdict)||typeof state.notes!=='string'||state.notes.length>1000||!Array.isArray(state.gates)||state.gates.some(g=>!['correct','irrelevant','useful'].includes(g))||new Set(state.gates).size!==state.gates.length)throw Error('Record a valid review decision and checks.');const selected=inspect(data,state.world,state.task,state.method),control=inspect(data,state.world,state.task,'full_guard');const checks={correct:selected.all_correct,irrelevant:selected.stable_irrelevant,useful:selected.useful_task_response};return {application:'Memory Aperture preference-policy review',notice:'Reader review of saved authored catalogs; no new model call, permission change, human preference study or deployment guarantee.',saved_payload_sha256:sha,reader:{verdict:state.verdict,notes:state.notes,required_checks:state.gates},checks,required_checks_pass:state.gates.every(g=>checks[g]),no_required_checks:state.gates.length===0,selected,full_guard_control:control,identity_index_base:0,source_freeze:data.freeze};}
