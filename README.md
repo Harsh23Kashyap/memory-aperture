@@ -19,4 +19,4 @@ python -m http.server 8830
 
 Open website/dist/ on the local server. Reproducing native inference separately requires the recorded model files, runtime and compatible MPS machine; building the page does not reproduce those measurements. QUALITY.md records the actual native checks and first official performance report: mobile 98, desktop 100; other automated categories 100. Spoken screen-reader and device checks remain separate.
 
-Owned code is MIT. Fonts retain their SIL OFL1.1 notices; see website/ASSETS.md. Codex assisted with the implementation and interface. No university endorsement or research appointment is implied.
+Owned code is MIT. Fonts retain their SIL OFL1.1 notices; see website/ASSETS.md.  No university endorsement or research appointment is implied.
