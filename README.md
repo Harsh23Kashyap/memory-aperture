@@ -12,6 +12,9 @@ Read FINDINGS.md for the outcome, PROTOCOL.md for the prospective specification,
 
 The website build uses saved native receipts and independent scalar checks, with no new model inference:
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python -m website.build
 python -m http.server 8830
