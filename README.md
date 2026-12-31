@@ -1,5 +1,7 @@
 # Memory Aperture
 
+[Interactive review](https://harsh23kashyap.github.io/memory-aperture/upgraded/)
+
 Live application: https://harsh23kashyap.github.io/memory-aperture/
 
 A small experiment on which memory fields a client should supply, plus an interactive replay of recorded decisions. It follows Angelina Wang and collaborators' work on offline evaluation and personalization.
