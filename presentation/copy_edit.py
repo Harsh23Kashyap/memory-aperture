@@ -144,6 +144,54 @@ def update_retry(root):
     return replacements
 
 
+def mobile_memory_diagram(html):
+    if 'id="memory-shutter"' not in html:
+        return html
+    diagram = """<ol class="memory-flow" aria-label="Example of field filtering">
+  <li data-flow-step="profile">
+    <strong>Stored profile</strong>
+    <dl><div><dt>Theme</dt><dd>Drawing</dd></div><div><dt>Favorite item</dt><dd>Unrelated hobby</dd></div></dl>
+  </li>
+  <li data-flow-step="filter">
+    <strong>Check the permission</strong>
+    <dl><div><dt>Theme</dt><dd>Included for this task</dd></div><div><dt>Favorite item</dt><dd>Left out</dd></div></dl>
+  </li>
+  <li data-flow-step="request">
+    <strong>Request ready</strong>
+    <p>The request carries the catalog, the question, and the drawing preference.</p>
+  </li>
+</ol>
+"""
+    marker = '<p id="explain-caption"'
+    assert html.count(marker) == 1
+    html = html.replace(marker, diagram + marker, 1)
+    style = """<style id="responsive-memory-flow">
+.memory-flow { display: none; margin: 1rem 0; padding: 0; list-style: none; }
+.memory-flow li { position: relative; border: 1px solid var(--line); border-inline-start: 3px solid var(--line); border-radius: 10px; padding: .7rem .85rem; background: var(--bg); }
+.memory-flow li + li { margin-block-start: .55rem; }
+.memory-flow strong { display: block; margin-bottom: .25rem; }
+.memory-flow dl, .memory-flow dd, .memory-flow p { margin: 0; }
+.memory-flow dl > div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .1rem .6rem; }
+.memory-flow dt { font-weight: 600; }
+.memory-flow dd { color: var(--muted); }
+.instrument:has(#memory-shutter[data-stage="0"]) [data-flow-step="profile"],
+.instrument:has(#memory-shutter:is([data-stage="1"], [data-stage="2"])) [data-flow-step="filter"],
+.instrument:has(#memory-shutter:is([data-stage="3"], [data-stage="4"])) [data-flow-step="request"] {
+  border-inline-start-color: var(--accent);
+  border-inline-start-width: 5px;
+  padding-inline-start: calc(.85rem - 2px);
+}
+@media (max-width: 700px) {
+  #memory-shutter { display: none; }
+  .memory-flow { display: block; }
+}
+body[data-large-type="true"] .memory-flow { display: block; }
+</style>
+"""
+    assert '</head>' in html
+    return html.replace('</head>', style + '</head>', 1)
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('site');args=parser.parse_args();root=Path(args.site)
     assert (root/'index.html').is_file()
@@ -153,7 +201,7 @@ def main():
         old=path.read_text();new=CopyEditor(old).edited()
         for previous, current in sri.items():
             new = new.replace(previous, current)
-        if path.name == "index.html": new=visible_focus(new)
+        if path.name == "index.html": new=mobile_memory_diagram(visible_focus(new))
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
